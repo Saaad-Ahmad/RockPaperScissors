@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="Rock Paper Scissors.css" />
+  <title>Rock Paper Scissors Game</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Rock Paper Scissors</h1>
+    <div class="game-area">
+      <div class="score-board">
+        <div class="score" id="user">
+          <p id="user-score">0</p>
+          <p>You</p>
+        </div>
+        <div class="score" id="comp">
+          <p id="comp-score">0</p>
+          <p>Computer</p>
+        </div>
+      </div>
+      <div class="choices">
+        <div class="choice" id="rock">
+          <img src="./Images/rock.png" />
+        </div>
+        <div class="choice" id="paper">
+          <img src="./Images/paper.png" />
+        </div>
+        <div class="choice" id="scissors">
+          <img src="./Images/scissors.png" />
+        </div>
+      </div>
+      <div class="msg-container">
+        <p id="msg">Make your move!</p>
+      </div>
+    </div>
+    <div class="history-container">
+      <h2>Game History</h2>
+      <ul id="history"></ul>
+    </div>
+    <button id="reset">Reset Game</button>
+  </div>
+
+  <audio id="win-sound" src="./sounds/win.mp3"></audio>
+  <audio id="lose-sound" src="./sounds/lose.mp3"></audio>
+  <audio id="draw-sound" src="./sounds/draw.mp3"></audio>
+
+  <script src="Rock Paper Scissors.js"></script>
+</body>
+</html>
